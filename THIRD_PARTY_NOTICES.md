@@ -2,7 +2,7 @@
 
 Sapphire includes adapted translation data from [BingKKni/SkyBlockZH](https://github.com/BingKKni/SkyBlockZH), commit `b8565af0d1eb9a7e946b7cf6f69867d214c1ea75`, retrieved on 2026-10-22.
 
-The upstream project and the adapted corpus are licensed under **GPL-3.0-only**. The complete license is included in `src/main/resources/defaults/third-party/skyzh-LICENSE.txt` and installed beside the local dictionaries. This corpus is not covered by Sapphire's original CC0 dedication. The mod metadata identifies both licenses; redistributions containing this material must retain its notices and comply with GPL-3.0-only, including the applicable corresponding-source requirements.
+The upstream project and the adapted corpus are licensed under **GPL-3.0-only**. The complete license is included in `src/main/resources/defaults/third-party/skyzh-LICENSE.txt` and installed beside the local dictionaries. Sapphire's own code license does not apply to this corpus. Redistributors must retain its notices and comply with GPL-3.0-only, including the applicable corresponding-source requirements.
 
 The adapted data is stored separately in `src/main/resources/defaults/translations/community-skyzh.json`. Every record retains its upstream file and record ID. `tools/import_skyzh.py` documents the adaptation: only records marked verified by upstream are considered. Numeric placeholders are converted to typed templates; explicitly linked UI continuation lines are joined into complete paragraphs. Unsupported placeholder types, unreviewed terminology, conflicting translations, and incompatible captured styles are excluded. Local terminology is normalized, and Sapphire's existing dictionaries take priority. No SkyBlockZH Java code was copied.
 
